@@ -91,6 +91,11 @@ The energy expectation value is computed by numerical integration over a grid fr
 ```bash
 pip install tensorflow numpy matplotlib
 ```
+The full list of dependencies is:
+tensorflow>=2.10.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+All three are standard scientific Python packages. TensorFlow is used for the neural network and automatic differentiation. NumPy handles the numerical grid and integration. Matplotlib produces all five diagnostic plots. No other packages are required.
 
 **Run the full sweep**
 
